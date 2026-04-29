@@ -36,7 +36,7 @@ California Housing — predicting median house prices from 8 features across ~20
 | Training data | 0.64 |
 | Test data (unseen) | 0.61 |
 
-Training and test scores are close, indicating the model generalises well without overfitting — a direct effect of the ridge regularisation term.
+Training and test scores are close, indicating the model generalises well without overfitting — a direct effect of the ridge regularisation term. Results are reproducible with `np.random.seed(42)`. Without a fixed seed, test R² varies between ~0.35 and 0.61 depending on weight initialization.
 
 ## Tech
 
